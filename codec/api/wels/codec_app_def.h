@@ -313,7 +313,10 @@ typedef enum {
   LEVEL_4_2 = 42,
   LEVEL_5_0 = 50,
   LEVEL_5_1 = 51,
-  LEVEL_5_2 = 52
+  LEVEL_5_2 = 52,
+  LEVEL_6_0 = 60,
+  LEVEL_6_1 = 61,
+  LEVEL_6_2 = 62
 } ELevelIdc;
 
 /**
