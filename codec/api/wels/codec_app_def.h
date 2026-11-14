@@ -598,6 +598,7 @@ typedef struct TagEncParamExt {
   bool    bPsnrY;                      ///< get Y PSNR stats for the whole video sequence
   bool    bPsnrU;                      ///< get U PSNR stats for the whole video sequence
   bool    bPsnrV;                      ///< get V PSNR stats for the whole video sequence
+  bool    bSubcodecMode;               ///< enable subcodec sprite-compositing constraints (MV cap, no intra in P-frames, no sub-partitions, padding recon override, reduced log2_max_frame_num); default false
 } SEncParamExt;
 
 /**

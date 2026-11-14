@@ -351,6 +351,7 @@ typedef struct TagWelsSvcCodingParam: SEncParamExt {
     bPsnrY = pCodingParam.bPsnrY;
     bPsnrU = pCodingParam.bPsnrU;
     bPsnrV = pCodingParam.bPsnrV;
+    bSubcodecMode = pCodingParam.bSubcodecMode;
     if (iUsageType == SCREEN_CONTENT_REAL_TIME && !bIsLosslessLink && bEnableLongTermReference) {
       bEnableLongTermReference = false;
     }
