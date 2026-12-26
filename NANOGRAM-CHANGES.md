@@ -1,6 +1,6 @@
 # Nanogram changes to cisco/openh264
 
-Branch `nanogram` = cisco/openh264 `v2.7.0` (`1bca6231`) plus two commits. Both are the delta the Nanogram iOS app
+Branch `nanogram` = cisco/openh264 `v2.7.0` (`1bca6231`), main merged up to `d6f1960c` (2026-12-26), plus two commits. Both are the delta the Nanogram iOS app
 carried in its vendored copy (`third-party/openh264`, commit 466d8350 of the iOS repository); iOS, macOS and Android
 now build the same source from this branch.
 
